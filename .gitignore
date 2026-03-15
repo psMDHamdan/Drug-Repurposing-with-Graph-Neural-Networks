@@ -1,0 +1,22 @@
+# Environment
+venv/
+__pycache__/
+*.pyc
+
+# Data
+data/*.json
+data/*.csv
+data/*.tsv
+data/*.txt
+data/*.gz
+data/processed/
+
+# Results
+results/*.pt
+results/*.csv
+results/*.png
+
+# System
+.DS_Store
+.gemini/
+.env
